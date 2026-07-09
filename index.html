@@ -120,7 +120,7 @@
       script.onload = () => {
         createUnityInstance(canvas, config, (progress) => {
           document.querySelector("#unity-progress-bar-full").style.width = 100 * progress + "%";
-              }).then((unityInstance) => {    
+              }).then((unityInstance) => {
                 const videoElement = document.getElementById('input_video');
 
                 const pose = new Pose({locateFile: (file) => {
